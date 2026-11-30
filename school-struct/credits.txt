@@ -1,5 +1,5 @@
 // This folder was generated using school-struct //
-@ author: Nils Henrik Backhaus
+@ author: nilshback
 @ date: 30.11.2026
 
 Intended use embeds:
