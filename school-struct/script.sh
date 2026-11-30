@@ -15,7 +15,7 @@ months=("1jan" "2feb" "3mar" "4apr" "5may" "6jun" "7jul" "8aug" "9sep" "10oct" "
 cclasses=0
 
 echo -e "${cblue} School structurizer (script.sh) ${creset} | ${clbue} Hello! This script will create classes as folders for you, that embed all months. ${creset}"
-echo -e "${cgrey} NOTE: Ensure you have a preset destination in which we will structurize your classes. ${creset}"
+echo -e "${cgrey} NOTE: Ensure you have a preset destination in which we will structurize your classes. Otherwise we will just create a new folder. ${creset}"
 echo -e "${cgrey} NOTE: Every class folder automatically contains 13 subfolders: 12 for the months and 1 archive folder. You will also find 1 .txt file which serves for credits. ${creset}"
 
 read -p "Type destination folder name (if not exist, we will create a new folder) (in this dir): " dest
