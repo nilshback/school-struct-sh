@@ -1,0 +1,14 @@
+// This folder was generated using school-struct //
+@ author: nilshback
+@ date: 30.11.2026
+
+Intended use embeds:
+- Homework
+- Notes
+- Worksheets
+- Projects
+- Storage
+
+Archive olders files in the created '0archives' folder.
+
+// Thanks for using my tool. //
